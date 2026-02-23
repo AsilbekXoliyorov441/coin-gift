@@ -209,7 +209,7 @@ const GiftCard = ({ name, coin, images, id, active }) => {
           onClick={() => setIsModalOpen(true)}
           className="mt-4 bg-blue-500 cursor-pointer hover:bg-blue-600 text-white py-2 rounded-lg shadow-md text-sm sm:text-base"
         >
-          Sotib olish
+          Sotib olishaskbhfge
         </button>
       </div>
 
